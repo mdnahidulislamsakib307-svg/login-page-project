@@ -22,7 +22,8 @@ A clean, animated login and sign up page built with HTML and CSS.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/mdnahidulislamsakin307-svg/YOUR-REPO.git
+   git clone https://github.com/mdnahidulislamsakin307-svg/animated-login.git
+cd animated-login
    ```
 
 2. Open the project folder:
