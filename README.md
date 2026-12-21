@@ -23,13 +23,12 @@ A clean, animated login and sign up page built with HTML and CSS.
 
    ```bash
    git clone https://github.com/mdnahidulislamsakin307-svg/animated-login.git
-cd animated-login
    ```
 
 2. Open the project folder:
 
    ```bash
-   cd YOUR-REPO
+   cd animated-login
    ```
 
 3. Open `index.html` in your browser.
